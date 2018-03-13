@@ -230,7 +230,7 @@ Functions written in C++ are used to illustrate the main idea for the implementa
 
   void ntt(vector<int>& a, int md, bool op); 
   /* op = true for inverse ntt, md is the prime mod required for ntt */
-  /* implementation of ntt is similar to fft (reductions are done in prime field) */
+  /* implementation of ntt is similar to fft (all operations are in prime field) */
   /* precalculation of roots involves finding the generator for the prime field */
 
   void fwht(vector<int>& a, bool op){ 
@@ -266,15 +266,15 @@ Functions written in C++ are used to illustrate the main idea for the implementa
 - **Convolution** for N-length
   - **Linear Convolution** for complex/prime field will be implemented using FFT/NTT respectively - `O(N lg(N))`.
   ```
-  conv(a, b) = ifft(fft(a) fft(b)) (juxtaposition denotes pointwise-multiply)
+  conv(a, b) = ifft(fft(a) fft(b)) (juxtaposition denotes pointwise-multiplication)
   ```
   - **XOR Convolution** will be implemented using FWHT - `O(N lg(N))`.
   ```
-  conv_xor(a, b) = ifwht(fwht(a) fwht(b)) (juxtaposition denotes pointwise-multiply)
+  conv_xor(a, b) = ifwht(fwht(a) fwht(b)) (juxtaposition denotes pointwise-multiplication)
   ```
   - **AND/OR Convolution** will be implemented using Fast Zeta Transform and Fast Mobius Transform - `O(N lg(N))`.
   ```
-  fmt(fzt(a) fzt(b)) (juxtaposition denotes pointwise-multiply)
+  fmt(fzt(a) fzt(b)) (juxtaposition denotes pointwise-multiplication)
   will give and/or convolution respectively for superset/subset variant of the zeta, mobius transforms
   ```
   - **Subset Convolution** will be implemented using Submask Iteration - `O(N ** lg(3))`.
@@ -381,7 +381,7 @@ Out[]: 4 + 13*x + 28*x**2 + 27*x**3 + 18*x**4
 ```python
 In []: a = [1, 2, 3, 4] # indices are 00, 01, 10, 11, in binary
 In []: transform(a, type='zeta_subset') # sum over subsets
-Out[]: [1, 3, 4, 10] # a[00], a[01] + a[00], a[10] + a[00], a[11] + a[10] + a[01] + a[00]
+Out[]: [1, 3, 4, 10] # a[00], a[01]+a[00], a[10]+a[00], a[11]+a[10]+a[01]+a[00]
 ```
 
 - eval_lhrcc
