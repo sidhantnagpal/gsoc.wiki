@@ -230,7 +230,7 @@ Functions written in C++ are used to illustrate the main idea for the implementa
 
   void ntt(vector<int>& a, int md, bool op); 
   /* op = true for inverse ntt, md is the prime mod required for ntt */
-  /* implementation of ntt is similar to fft (all operations are in prime field) */
+  /* implementation of ntt is similar to fft (all operations in prime field) */
   /* precalculation of roots involves finding the generator for the prime field */
 
   void fwht(vector<int>& a, bool op){ 
@@ -448,7 +448,7 @@ I plan to continue discussing and working on the following areas post GSoC:
 
 [2] [SymPy Mailing List](https://groups.google.com/forum/#!topic/sympy/MN72q5iQOGc): Numerical Evaluation of Linear Recurrences
 
-[3] [SymPy Mailing List](https://groups.google.com/forum/#!topic/sympy/5ODQUOlVbCc): Discussion about coefficient enumeration for Rational Generating Functions
+[3] [SymPy Mailing List](https://groups.google.com/forum/#!topic/sympy/5ODQUOlVbCc): Discussion on coefficient enumeration for Rational Generating Functions
 
 [4] [Issue #14266](https://github.com/sympy/sympy/issues/14266): Issue about Cayley Hamilton Theorem
 
