@@ -72,8 +72,7 @@ useful in Python are _generator expressions_, _list/dict comprehension_, and _ar
     -1/3
     ```
   * `@cacheit decorator`
-    The `@cacheit` decorator seamlessly reduces the complexity of dynamic programming problems. For example, the complexity of recursive evaluation of Pascal's Identity is reduced from exponential to quadratic, by just adding the `@cacheit` decorator.
-    exponential to quadratic.
+    Seamlessly reduces the complexity of dynamic programming problems. For example, the complexity of recursive evaluation of Pascal's Identity is reduced from exponential to quadratic, by just adding the `@cacheit` decorator.
     ```python
     @cacheit
     def ncr(n,r):
