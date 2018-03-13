@@ -83,7 +83,7 @@ useful in Python are _generator expressions_, _list/dict comprehension_, and _ar
   * `diff function`
     Eases the computation of derivatives, especially for multivariate functions, of higher order.
     ```python
-    >> diff(x*y**2*z**3,x,y,y,z,3)
+    >>> diff(x*y**2*z**3,x,y,y,z,3)
     12
     ```
 * I am familiar with the concept of Version Control Systems, but have only used _Git_ and _GitHub_,
@@ -200,10 +200,10 @@ Functions written in C++ are used to illustrate the main idea for the implementa
   These transformations will transform a polynomial in coefficient form to point-value form.
   The following functions illustrate the iterative implementation for the same.
   ```cpp
-  void fft(vector< complex<double> >& a, bool op){ 
+  void fft(vector< complex<double> >& a, bool op){
       /* op = true for inverse fft */
 
-      int n = a.size(); 
+      int n = a.size();
       // n <= N, both being powers of 2, N is required for precomputation of roots
       for(int i = 0; i < n; ++i){
           int j = 0, x = i, y = n-1;
@@ -227,12 +227,12 @@ Functions written in C++ are used to illustrate the main idea for the implementa
       }
   }
 
-  void ntt(vector<int>& a, int md, bool op); 
+  void ntt(vector<int>& a, int md, bool op);
   /* op = true for inverse ntt, md is the prime mod required for ntt */
   /* implementation of ntt is similar to fft (all operations in prime field) */
   /* precalculation of roots involves finding the generator for the prime field */
 
-  void fwht(vector<int>& a, bool op){ 
+  void fwht(vector<int>& a, bool op){
       /* op = true for inverse fwht */
 
       int n = a.size();
@@ -260,7 +260,7 @@ Functions written in C++ are used to illustrate the main idea for the implementa
       }
     }
   }
-  // for sum over subsets the if condition is negated, 
+  // for sum over subsets the if condition is negated,
   // hence only submasks of mask are considered
   ```
 - **Convolution** for N-length
@@ -282,14 +282,14 @@ Functions written in C++ are used to illustrate the main idea for the implementa
   void conv_subset(int a[], int b[], int c[], int N){
     for(int mask = 0; mask < N; ++mask){
       // traverse submasks of mask in lexicographic order
-      for(int smask = mask; ; smask = (smask-1) & mask){ 
+      for(int smask = mask; ; smask = (smask-1) & mask){
         c[mask] += a[smask] * b[mask^smask];
         if(smask == 0) break;
       }
     }
   }
   // Complexity of the subroutine (for N = 2**k) is
-  // sum {0 <= i <= k} C(k, i) * 2**i = (1 + 2)**k = 3**k 
+  // sum {0 <= i <= k} C(k, i) * 2**i = (1 + 2)**k = 3**k
   //                                  = 3**lg(N) = N**lg(3)
   ```
 - **Evaluation of LHRCC** of order `k` at `n`
@@ -304,7 +304,7 @@ Functions written in C++ are used to illustrate the main idea for the implementa
   vector<int> c; // coefficients of recurrence
   vector<int> rec(long long n){
       /* returns the vector of coefficients for representing A^n */
-      
+
       if(n<k){
         /* handle base case */
       }else{
@@ -350,17 +350,17 @@ def transform(a, type='fourier', mod=None):
 ```
 ```python
 def eval_lhrcc(b, c, n, mod=None):
-  '''
-  lhrcc :  linear homogeneous recurrence with constant coefficients (say h)
-  b     :  base cases for recurrence
-  c     :  list of coefficients of recurrence
-  n     :  evaluation of recurrence at n
-  mod   :  modular reduction of value of recurrence at n
+    '''
+    lhrcc :  linear homogeneous recurrence with constant coefficients (say h)
+    b     :  base cases for recurrence
+    c     :  list of coefficients of recurrence
+    n     :  evaluation of recurrence at n
+    mod   :  modular reduction of value of recurrence at n
 
-  let k = len(b) = len(c) = order of h, then
-  h(n) = b[n]       ; for 0 <= n < k
-  h(n) = sum{i=1}^{k} c[i] * h(n-i) ; for n >= k
-  '''
+    let k = len(b) = len(c) = order of h, then
+    h(n) = b[n]       ; for 0 <= n < k
+    h(n) = sum{i=1}^{k} c[i] * h(n-i) ; for n >= k
+    '''
 ```
 <br></br>
 The API and usage for SymPy is given below,
@@ -403,7 +403,7 @@ work for the period, where I might have other commitments.
 
 **Community Bonding Period (April 23 - May 15)**
 
-I would spend this time studying the existing modules thoroughly and comprehending the modules required to be implemented. I would also take this time for interacting with mentors and get concrete details of expected work to be completed. I will be having my end semester examination for the first two weeks of May, which will affect my pace slightly during the latter period.</br></br>
+I would spend this time studying the existing modules thoroughly and comprehending the modules required to be implemented. I would also take this time for interacting with mentors and get concrete details of expected work to be completed. I will be having my end semester examination for the first two weeks of May, which will affect my pace slightly during the latter period.
 
 **Week 1, 2, 3 (May 16 - June 4)**
 - FFT (Fast Fourier Transform)
@@ -434,7 +434,7 @@ I would spend this time studying the existing modules thoroughly and comprehendi
 **Final Evaluation Period (August 7 - August 14)**
 
 **Post GSoC**
-<br></br>
+
 SymPy is pretty close to my interests and academics, I plan to actively maintain and review my code, and keep contributing to SymPy.
 <br></br>
 I plan to continue discussing and working on the following areas post GSoC:
