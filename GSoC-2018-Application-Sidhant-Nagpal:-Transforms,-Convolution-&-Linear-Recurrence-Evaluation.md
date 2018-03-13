@@ -249,6 +249,7 @@ Functions written in C++ are used to illustrate the main idea for the implementa
   }
   ```
   - **Fast Zeta & Mobius Transform** will be implemented using Dynamic Programming Paradigm - `O(N lg(N))`.
+  <br></br>
   This is implemented using a technique called Yate's DP (Dynamic Programming).
   ```cpp
   void yate(int dp[], int N, int sgn){ // sgn = +1 for zeta, -1 for mobius
