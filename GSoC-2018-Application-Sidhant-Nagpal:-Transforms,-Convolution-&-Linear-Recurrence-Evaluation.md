@@ -133,21 +133,21 @@ Since it is difficult to obtain and represent closed form expressions of high or
 Reduction of powers of square matrices, subject to their characteristic polynomial will help in representing them as minimal self-polynomial without having to require polynomial division or polynomial modulo algorithms (which have a large constant factor).
 
 The following major modules are to be implemented:
-1. Numerical Transforms:
-* Fast Fourier Transform (FFT)
-* Number Theoretic Transform (NTT)
-* Fast Walsh Hadamard Transform (FWHT)
-* Fast Zeta Transform
-* Fast Mobius Transform
+- Numerical Transforms
+  - Fast Fourier Transform (FFT)
+  - Number Theoretic Transform (NTT)
+  - Fast Walsh Hadamard Transform (FWHT)
+  - Fast Zeta Transform
+  - Fast Mobius Transform
 
-2. Numerical Convolution:
-* Linear Convolution
-* Arithmetic Convolution (`Bitwise AND, OR, XOR`)
-* Subset Convolution (`Bitmasks`)
+- Numerical Convolution
+  - Linear Convolution
+  - Arithmetic Convolution (`Bitwise AND, OR, XOR`)
+  - Subset Convolution (`Bitmasks`)
 
-3. Numerical Evaluation of LHRCC:
-* using Cayley Hamilton Theorem
-* using Cayley Hamilton Theorem & Number Theoretic Transform (`for special prime fields`)
+- Numerical Evaluation of LHRCC
+  - using Cayley Hamilton Theorem
+  - using Cayley Hamilton Theorem & Number Theoretic Transform (`for special prime fields`)
 
 ### Theory
 - **Transforms**
