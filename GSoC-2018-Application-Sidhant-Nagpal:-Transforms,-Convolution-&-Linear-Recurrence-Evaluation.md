@@ -152,11 +152,11 @@ The following major modules are to be implemented:
 ### Theory
 - **Transforms**
 
-  ![Discrete Fourier Transform](https://image.ibb.co/i6z4OH/dft.png)
+  ![Discrete Fourier Transform](https://image.ibb.co/h8QWFH/dft.png)
 
   - **Fast Fourier Transform**
 
-    ![Fast Fourier Transform](https://image.ibb.co/k8utHc/fft.png)
+    ![Fast Fourier Transform](https://image.ibb.co/f5zaaH/fft.png)
 
   - **Number Theoretic Transform**
 
@@ -164,7 +164,7 @@ The following major modules are to be implemented:
 
   - **Fast Walsh Hadamard Transform**
 
-    ![Fast Walsh Hadamard Transform](https://image.ibb.co/caNkVx/wht.png)
+    ![Fast Walsh Hadamard Transform](https://image.ibb.co/mb0gFH/wht.png)
 
   - **Zeta Transform** for sets `S'' ⊆ S' ⊆ S` or equivalently bitmasks `j ⊆ i ⊆ n`, denoted by `capped f`.
 
