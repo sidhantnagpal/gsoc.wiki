@@ -46,7 +46,7 @@ Mathematics), RMO (Regional Mathematics Olympiad)_. I have also participated in 
 Olympiads - _KVPY (Kishore Vaigyanik Protsahan Yojana) Scholar, NTSE (National Talent Search
 Examination) Stage 2_.
 Since the start of college, I have been avid for Algorithms & Data Structures, having solved
-a total of about 1000 algorithmic problems on various Online Judges - _Codeforces, SPOJ,
+over a 1000 algorithmic problems on various Online Judges - _Codeforces, SPOJ,
 CodeChef, TopCoder_.
 I have been presented with _Ramanujan Award_ by _NSIT_ for excellent academic performance in
 the Mathematics Courses which were a part of the curriculum.
