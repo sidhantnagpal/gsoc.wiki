@@ -230,7 +230,7 @@ Functions written in C++ are used to illustrate the main idea for the implementa
 
   void ntt(vector<int>& a, int md, bool op); 
   /* op = true for inverse ntt, md is the prime mod required for ntt */
-  /* implementation of ntt is very similar to fft, just the reductions are done in prime field */
+  /* implementation of ntt is very similar to fft (reductions are done in prime field) */
   /* precalculation of roots involves finding the generator for the prime field */
 
   void fwht(vector<int>& a, bool op){ 
@@ -260,20 +260,24 @@ Functions written in C++ are used to illustrate the main idea for the implementa
       }
     }
   }
-  // for sum over subsets the if condition is negated, hence only submasks of mask are considered
+  // for sum over subsets the if condition is negated, 
+  // hence only submasks of mask are considered
   ```
 - **Convolution** for N-length
   - **Linear Convolution** for complex/prime field will be implemented using FFT/NTT respectively - `O(N lg(N))`.
   ```
-  conv(a, b) = ifft(fft(a) fft(b)) (juxtaposition denotes pointwise-multiplication)
+  conv(a, b) = ifft(fft(a) fft(b))     
+  (juxtaposition denotes pointwise-multiplication)
   ```
   - **XOR Convolution** will be implemented using FWHT - `O(N lg(N))`.
   ```
-  conv_xor(a, b) = ifwht(fwht(a) fwht(b)) (juxtaposition denotes pointwise-multiplication)
+  conv_xor(a, b) = ifwht(fwht(a) fwht(b))    
+  (juxtaposition denotes pointwise-multiplication)
   ```
   - **AND/OR Convolution** will be implemented using Fast Zeta Transform and Fast Mobius Transform - `O(N lg(N))`.
   ```
-  fmt(fzt(a) fzt(b)) (juxtaposition denotes pointwise-multiplication)
+  fmt(fzt(a) fzt(b))     
+  (juxtaposition denotes pointwise-multiplication)
   will give and/or convolution respectively for superset/subset variant of the zeta, mobius transforms
   ```
   - **Subset Convolution** will be implemented using Submask Iteration - `O(N ** lg(3))`.
