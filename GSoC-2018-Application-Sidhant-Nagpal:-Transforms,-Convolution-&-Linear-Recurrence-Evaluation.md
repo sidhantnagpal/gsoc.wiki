@@ -28,7 +28,7 @@ Heading | Details
 **Name**                  |   Sidhant Nagpal
 **University**            |   [Netaji Subhas Institute of Technology, India](http://www.nsit.ac.in/)
 **Email**                 |   sidhantnagpal97@gmail.com
-**GitHub/Gitter/IRC**     |   [sidhantnagpal](https://github.com/sidhantnagpal)
+**GitHub/Gitter**     |   [sidhantnagpal](https://github.com/sidhantnagpal)
 **LinkedIn**              |   [sidhantnagpal](https://www.linkedin.com/in/sidhantnagpal/)
 **Timezone**              |   IST (UTC+5:30)
 
