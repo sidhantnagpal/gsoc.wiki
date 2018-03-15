@@ -308,7 +308,7 @@ Functions written in C++ are used to illustrate the main idea for the implementa
       if(n<k){
         /* handle base case */
       }else{
-        vector<int> h = rec(n >> 1, k);
+        vector<int> h = rec(n >> 1);
         vector<int> s(k << 1 | (n & 1), 0); // size 2k if n is even, else 2k + 1
         int *u = &s[n&1]; // multiply by A if n is odd
 
