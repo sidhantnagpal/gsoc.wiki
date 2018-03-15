@@ -406,30 +406,51 @@ work for the period, where I might have other commitments.
 I would spend this time studying the existing modules thoroughly and comprehending the modules required to be implemented. I would also take this time for interacting with mentors and get concrete details of expected work to be completed. I will be having my end semester examination for the first two weeks of May, which will affect my pace slightly during the latter period.
 
 **Week 1, 2, 3 (May 16 - June 4)**
+<br></br>
+Implement the modules:
 - FFT (Fast Fourier Transform)
 - NTT (Number Theoretic Transform)
 - FWHT (Fast Walsh Hadamard Transform)
 
+and write basic tests for the same.
+
 **Week 4, 5 (June 5 - June 15)**
+<br></br>
+Implement the modules:
 - Linear Convolution
 - Arithmetic Convolution (`XOR`)
-- **Evaluation I**
+
+by extending the transforms (`FFT`, `NTT`, `FWHT`), and write basic tests for the same.
+
+End of Week 5 - **Evaluation I**
 
 **Week 6, 7 (June 16 - June 29)**
+<br></br>
+Write the module for
 - Evaluation of Linear Homogeneous Recurrences with Constant Coefficients (General-Purpose Method)
 
+and test evaluation for complex recurrences.
+
 **Week 8, 9 (June 30 - July 13)**
+<br></br>
+Implement the modules:
 - Fast Zeta Transform
 - Fast Mobius Transform
-- **Evaluation II**
+
+and write basic tests for them.
+
+End of Week 9 - **Evaluation II**
 
 **Week 10, 11 (July 14 - July 30)**
-- Arithmetic Convolution (`AND, OR`)
-- Subset Convolution
+<br></br>
+Implement the modules for
+- Arithmetic Convolution (`AND, OR`) using Fast Zeta/Mobius Transforms, with appropriate tests.
+- Subset Convolution using Submask Traversal, with proper tests.
 
 **Week 12 (August 1 - August 6)**
 - Write proper documentation and special tests for the modules, apart from including basic tests during coding.
 - Complete any unfinished work.
+- Buffer period.
 
 **Final Evaluation Period (August 7 - August 14)**
 
