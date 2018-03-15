@@ -125,7 +125,7 @@ The concept and applications of _Transforms_ and _Convolution_ is very important
 Computer Algebra. I have suggested the implementation of modules on the [SymPy Group](https://groups.google.com/forum/#!topic/sympy/vZLd0Vj-3Ho).
 One important application of this module will be, that it will provide a transform (Number Theoretic
 Transform) that will be used for the optimal _Evaluation of Linear Homogeneous Recurrences with Constant Coefficients (LHRCC)_ in special prime fields, that I have proposed on the [SymPy Group](https://groups.google.com/forum/#!topic/sympy/MN72q5iQOGc).
-For general-purpose computation, a useful Divide and Conquer method that uses _Cayley Hamilton Theorem_ will be used to comprehend the evaluation at large values, which will solve this problem more efficiently than direct matrix exponentiation.
+For generic computation, a useful Divide and Conquer method that uses _Cayley Hamilton Theorem_ will be used to comprehend the evaluation at large values, which will solve this problem more efficiently than direct matrix exponentiation.
 Another application of this method, would be to reduce large powers of square matrices (not
 necessarily diagonalizable), if their characteristic polynomial is known. This has an [open issue](https://github.com/sympy/sympy/issues/14266) on GitHub.
 Since it is difficult to obtain and represent closed form expressions of high order recurrences
@@ -133,20 +133,20 @@ Since it is difficult to obtain and represent closed form expressions of high or
 Reduction of powers of square matrices, subject to their characteristic polynomial will help in representing them as minimal self-polynomial without having to require polynomial division or polynomial modulo algorithms (which have a large constant factor).
 
 The following major modules are to be implemented:
-- Numerical Transforms
+- Transforms
   - Fast Fourier Transform (FFT)
   - Number Theoretic Transform (NTT)
   - Fast Walsh Hadamard Transform (FWHT)
   - Fast Zeta Transform
   - Fast Mobius Transform
 
-- Numerical Convolution
+- Convolution
   - Linear Convolution
   - Arithmetic Convolution (`Bitwise AND, OR, XOR`)
   - Subset Convolution (`Bitmasks`)
 
 - Numerical Evaluation of LHRCC
-  - using Cayley Hamilton Theorem
+  - using Cayley Hamilton Theorem (`generic method`)
   - using Cayley Hamilton Theorem & Number Theoretic Transform (`for special prime fields`)
 
 ### Theory
@@ -439,7 +439,7 @@ SymPy is pretty close to my interests and academics, I plan to actively maintain
 <br></br>
 I plan to continue discussing and working on the following areas post GSoC:
 - Ability to find coefficients of Rational Generating Functions by reduction to LHRCC.
-- Optimizing the evaluation of LHRCC (for specialised prime fields with NTT), as the general-purpose solution will fulfill the needs for practical usage without having any restrictions on the modulo.
+- Optimizing the evaluation of LHRCC (for specialised prime fields with NTT), as the generic method will fulfill the needs for practical usage without having any restrictions on the modulo.
 - Subset Convolution can be further sped upto `O(Nlg^2N)` using Fast Ranked Mobius/Zeta Transform, for better performance.
 
 
