@@ -358,8 +358,8 @@ def eval_lhrcc(b, c, n, mod=None):
     mod   :  modular reduction of value of recurrence at n
 
     let k = len(b) = len(c) = order of h, then
-    h(n) = b[n]       ; for 0 <= n < k
-    h(n) = sum{0 <= i < k} c[i] * h(n - 1 - i) ; for n >= k
+    h(n) = b[n]                                 ; for 0 <= n < k
+    h(n) = sum{0 <= i < k} c[i] * h(n - 1 - i)  ; for n >= k
     '''
 ```
 <br></br>
