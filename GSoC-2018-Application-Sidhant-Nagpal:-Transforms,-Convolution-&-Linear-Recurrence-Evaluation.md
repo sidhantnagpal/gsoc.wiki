@@ -359,7 +359,7 @@ def eval_lhrcc(b, c, n, mod=None):
 
     let k = len(b) = len(c) = order of h, then
     h(n) = b[n]       ; for 0 <= n < k
-    h(n) = sum{i=1}^{k} c[i] * h(n-i) ; for n >= k
+    h(n) = sum{0 <= i < k} c[i] * h(n - 1 - i) ; for n >= k
     '''
 ```
 <br></br>
@@ -483,4 +483,4 @@ I plan to continue discussing and working on the following areas post GSoC:
 
 [9] [Yate's DP - home.iitk.ac.in](https://web.archive.org/web/20170809150507/http://home.iitk.ac.in/~gsahil/cs498a/report.pdf): Fast Mobius & Zeta Transform, Subset Convolution
 
-[10] [CHT - discuss.codechef.com](https://discuss.codechef.com/questions/49614/linear-recurrence-using-cayley-hamilton-theorem): Linear Recurrences & Cayley Hamilton Theorem
+[10] [CHT - discuss.codechef.com](https://discuss.codechef.com/questions/49614/linear-recurrence-using-cayley-hamilton-theorem): Linear Homogeneous Recurrences with Constant Coefficients & Cayley Hamilton Theorem
