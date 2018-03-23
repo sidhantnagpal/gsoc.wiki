@@ -97,6 +97,7 @@ In case, I had some queries, I asked them on Gitter and got them resolved by act
 I started multiple issues which I found while using SymPy. I opened multiple PRs aimed at optimizing existing methods, adding new methods, and fixing open issues. I got timely feedback from the community for the same which helped me streamline the commits for the final merge.
 ### Pull Requests
 - (**Merged**) [PR #14321](https://github.com/sympy/sympy/pull/14321): Inverse trigonometric evaluation for compatible arguments: Added support for evaluation of inverse trigonometric non-symbolic expressions with real arguments, taking into account the range of inverse trigonometric functions.
+- (**Merged**) [PR #14544](https://github.com/sympy/sympy/pull/14544): Fix evaluation of Reciprocal Trigonometric Functions: Updated eval in ReciprocalTrigonometricFunction to fix evaluation of sec and csc functions
 - (**Merged**) [PR #14333](https://github.com/sympy/sympy/pull/14333): Resolve sign of modular inverse and handle negative modulo: Updated mod_inverse for negative modulo. Updated mod_inverse result to have same sign as the modulo.
 - (**Merged**) [PR #14278](https://github.com/sympy/sympy/pull/14278): Abs of base raised to exponent for complex non-symbol bases: Added support for computation of absolute value of complex non-symbolic powers.
 - (**Merged**) [PR #14249](https://github.com/sympy/sympy/pull/14249): Optimizing _eval_Mod in cores.power for very large powers: Integer modular exponentiation is optimized for very large powers, using Euler Totient Theorem and CRT (Chinese Remainder Theorem).
@@ -106,16 +107,17 @@ I started multiple issues which I found while using SymPy. I opened multiple PRs
 
 ### Issues
 - (**Fixed**) [Issue #14320](https://github.com/sympy/sympy/issues/14320): Improper results with inverse trigonometric functions
-- (**Fixed**) [Issue #14344](https://github.com/sympy/sympy/issues/14344): inv_mod in matrices.py uses totient calculation
+- (**Fixed**) [Issue #14543](https://github.com/sympy/sympy/issues/14543): Improper evaluation of Reciprocal Trigonometric Functions
 - (**Fixed**) [Issue #14332](https://github.com/sympy/sympy/issues/14332): Modular inverse for negative modulo and sign resolve
 - (**Fixed**) [Issue #14274](https://github.com/sympy/sympy/issues/14274): `Abs((4 + 5*I)**(6 + 7*I))`
 - (**Fixed**) [Issue #14260](https://github.com/sympy/sympy/issues/14260): `abs(I**n)`
 - (**Partially Fixed**) [Issue #14262](https://github.com/sympy/sympy/issues/14262): `log(I**I)`
+- (**Open**) [Issue #14344](https://github.com/sympy/sympy/issues/14344): inv_mod in matrices.py uses totient calculation
 - (**Open**) [Issue #14345](https://github.com/sympy/sympy/issues/14345): Inverse of a matrix for prime fields is not optimal
 - (**Open**) [Issue #14364](https://github.com/sympy/sympy/issues/14364): gcd and lcm of similar type of irrationals
 - (**Open**) [Issue #14258](https://github.com/sympy/sympy/issues/14258): Rationalizing instead of taking LCM of the Denominator
 - (**Open**) [Issue #14311](https://github.com/sympy/sympy/issues/14311): Integral `1/(sin(x)**4 + cos(x)**4)` can not be computed
-- (**Open**) [Issue #14355](https://github.com/sympy/sympy/issues/14355): Bidirectional limit of floor(sin(x)/x) at 0, is not correct
+- (**Open**) [Issue #14355](https://github.com/sympy/sympy/issues/14355): Bidirectional limit of `floor(sin(x)/x)` at 0, is not correct
 - (**Open**) [Issue #14412](https://github.com/sympy/sympy/issues/14412): `Sum(binomial(n, m)*sin(m*x)*cos((n-m)*x), (m, 0, n)).doit()`
 - (**Open**) [Issue #14478](https://github.com/sympy/sympy/issues/14478): Incorrect evaluation of `limit(x/2*floor(3/x),x,0,'+')`
 
