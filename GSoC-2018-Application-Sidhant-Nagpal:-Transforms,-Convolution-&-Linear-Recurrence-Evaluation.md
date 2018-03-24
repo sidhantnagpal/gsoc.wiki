@@ -68,22 +68,22 @@ useful in Python are _generator expressions_, _list/dict comprehension_, and _ar
     cumbersome, but subs function does it simply by merely substituting the symbols for values.
 
     ```python
-    >>> (x*z*cos(x*y*z)).subs({x:2,y:pi,z:S(1)/3})
+    >>> (x*z*cos(x*y*z)).subs({x:2, y:pi, z:S(1)/3})
     -1/3
     ```
   * `@cacheit decorator`
     Seamlessly reduces the complexity of dynamic programming problems. For example, the complexity of recursive evaluation of Pascal's Identity is reduced from exponential to quadratic, by just adding the `@cacheit` decorator.
     ```python
     @cacheit
-    def ncr(n,r):
+    def ncr(n, r):
       if r>n or r<0: return 0
       if r==0 or r==n: return 1
-      return ncr(n-1,r) + ncr(n-1,r-1)
+      return ncr(n-1, r) + ncr(n-1, r-1)
     ```
   * `diff function`
     Eases the computation of derivatives, especially for multivariate functions, of higher order.
     ```python
-    >>> diff(x*y**2*z**3,x,y,y,z,3)
+    >>> diff(x*y**2*z**3, x, y, y, z, 3)
     12
     ```
 * I am familiar with the concept of Version Control Systems, but have only used _Git_ and _GitHub_,
