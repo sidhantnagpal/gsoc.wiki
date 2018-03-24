@@ -112,14 +112,15 @@ I started multiple issues which I found while using SymPy. I opened multiple PRs
 - (**Fixed**) [Issue #14274](https://github.com/sympy/sympy/issues/14274): `Abs((4 + 5*I)**(6 + 7*I))`
 - (**Fixed**) [Issue #14260](https://github.com/sympy/sympy/issues/14260): `abs(I**n)`
 - (**Partially Fixed**) [Issue #14262](https://github.com/sympy/sympy/issues/14262): `log(I**I)`
+- (**Open**) [Issue #14311](https://github.com/sympy/sympy/issues/14311): Integral `1/(sin(x)**4 + cos(x)**4)` can not be computed
+- (**Open**) [Issue #14549](https://github.com/sympy/sympy/issues/14549): Definite Integral for Beta Function hangs
+- (**Open**) [Issue #14355](https://github.com/sympy/sympy/issues/14355): Bidirectional limit of `floor(sin(x)/x)` at 0, is not correct
+- (**Open**) [Issue #14412](https://github.com/sympy/sympy/issues/14412): `Sum(binomial(n, m)*sin(m*x)*cos((n-m)*x), (m, 0, n)).doit()`
+- (**Open**) [Issue #14478](https://github.com/sympy/sympy/issues/14478): Incorrect evaluation of `limit(x/2*floor(3/x),x,0,'+')`
 - (**Open**) [Issue #14344](https://github.com/sympy/sympy/issues/14344): inv_mod in matrices.py uses totient calculation
 - (**Open**) [Issue #14345](https://github.com/sympy/sympy/issues/14345): Inverse of a matrix for prime fields is not optimal
 - (**Open**) [Issue #14364](https://github.com/sympy/sympy/issues/14364): gcd and lcm of similar type of irrationals
 - (**Open**) [Issue #14258](https://github.com/sympy/sympy/issues/14258): Rationalizing instead of taking LCM of the Denominator
-- (**Open**) [Issue #14311](https://github.com/sympy/sympy/issues/14311): Integral `1/(sin(x)**4 + cos(x)**4)` can not be computed
-- (**Open**) [Issue #14355](https://github.com/sympy/sympy/issues/14355): Bidirectional limit of `floor(sin(x)/x)` at 0, is not correct
-- (**Open**) [Issue #14412](https://github.com/sympy/sympy/issues/14412): `Sum(binomial(n, m)*sin(m*x)*cos((n-m)*x), (m, 0, n)).doit()`
-- (**Open**) [Issue #14478](https://github.com/sympy/sympy/issues/14478): Incorrect evaluation of `limit(x/2*floor(3/x),x,0,'+')`
 
 ## The Project
 ### Problem & Motivation
