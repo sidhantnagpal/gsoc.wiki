@@ -391,7 +391,7 @@ Out[]: [1, 3, 4, 10] # a[00], a[01]+a[00], a[10]+a[00], a[11]+a[10]+a[01]+a[00]
 ```python
 In []: b = [1, 1] # f(0) = 1, f(1) = 1
 In []: c = [1, 1] # f(n) = 1 * f(n-1) + 1 * f(n-2)
-In []: eval_lhrcc(b, c, n=10) # 10th fibonacci number
+In []: eval_lhrcc(b, c, n=20) # 20th fibonacci number
 Out[]: 10946
 ```
 
@@ -485,5 +485,3 @@ I plan to continue discussing and working on the following areas post GSoC:
 [8] [FWHT - wikiwand.com](http://www.wikiwand.com/en/Fast_Walsh%E2%80%93Hadamard_transform): Fast Walsh Hadamard Transform
 
 [9] [Yate's DP - home.iitk.ac.in](https://web.archive.org/web/20170809150507/http://home.iitk.ac.in/~gsahil/cs498a/report.pdf): Fast Mobius & Zeta Transform, Subset Convolution
-
-[10] [CHT - discuss.codechef.com](https://discuss.codechef.com/questions/49614/linear-recurrence-using-cayley-hamilton-theorem): Linear Homogeneous Recurrences with Constant Coefficients & Cayley Hamilton Theorem
