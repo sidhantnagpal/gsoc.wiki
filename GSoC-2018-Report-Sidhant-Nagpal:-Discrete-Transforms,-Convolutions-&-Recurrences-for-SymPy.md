@@ -17,7 +17,7 @@ I have implemented all that was planned plus a few additional things (discoverin
 
 2. [sympy/sympy#14745](https://github.com/sympy/sympy/pull/14745): Add convolution sub-module including `convolution_fft`, `convolution_ntt` and a general method `convolution` for identifying the type of convolution and handling the cyclic convolution case, and include docstring, doctests, unit-tests.
 
-3. [sympy/sympy#14765](https://github.com/sympy/sympy/pull/14765): Implement walsh hadamard transform and include doctests, unit-tests, docstring for the same.
+3. [sympy/sympy#14765](https://github.com/sympy/sympy/pull/14765): Implement Walsh Hadamard Transform and include doctests, unit-tests, docstring for the same.
 
 4. [sympy/sympy#14783](https://github.com/sympy/sympy/pull/14783): Implement `convolution_fwht` and add support for keyword `dyadic` in the general `convolution` method, and include docstring, doctests, unit-tests.
 
