@@ -43,7 +43,7 @@ I have implemented all that was planned plus a few additional things (discoverin
 
 2. [sympy/sympy#14907](https://github.com/sympy/sympy/pull/14907): Fix exception handling for factorial modulo and refine the signature for general `convolution` method.
 
-3. [sympy/sympy-bot/#18](https://github.com/sympy/sympy-bot/pull/18): Fix the issue of incorrect links being referred in wiki by explicitly specifying the links instead of using relative paths.
+3. [sympy/sympy-bot#18](https://github.com/sympy/sympy-bot/pull/18): Fix the issue of incorrect links being referred in wiki by explicitly specifying the links instead of using relative paths.
 
 ## Future Work
 - Adding a user-facing public method that internally calls `discrete.recurrences.linrec` and possibly extending it for different types of recurrences as well.
