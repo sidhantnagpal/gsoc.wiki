@@ -1,4 +1,4 @@
-This wiki page summarises the work I have done during GSoC 2018 for SymPy. The links to PRs are in chronological order under each header. For following the progress made during GSoC, see my [blog](https://sidhantnagpal.github.io/blog.html) for the weekly posts.
+This wiki page summarises the work I have done during GSoC 2018 for SymPy. The links to PRs are in chronological order under each header. For following the progress made during GSoC, see my [blog](https://sidhantnagpal.github.io/blog) for the weekly posts.
 
 ## About Me
 
