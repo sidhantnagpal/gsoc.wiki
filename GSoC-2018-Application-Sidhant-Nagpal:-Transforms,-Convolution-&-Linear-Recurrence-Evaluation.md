@@ -3,8 +3,7 @@ Transforms, Convolution & Linear Recurrence Evaluation
 
 ## Table of Contents
 - [About Me](#about-me)
-  - [Personal Information](#personal-information)
-  - [Personal Background](#personal-background)
+  - [Background](#background)
   - [Programming Skills](#programming-skills)
 
 - [Contributions to SymPy](#contributions-to-sympy)
@@ -22,18 +21,7 @@ Transforms, Convolution & Linear Recurrence Evaluation
 
 ## About Me
 
-### Personal Information
-Heading | Details
---------|--------
-**Name**                  |   Sidhant Nagpal
-**University**            |   [Netaji Subhas Institute of Technology, India](http://www.nsit.ac.in/)
-**Email**                 |   sidhantnagpal97@gmail.com
-**GitHub/Gitter**     |   [sidhantnagpal](https://github.com/sidhantnagpal)
-**LinkedIn**              |   [sidhantnagpal](https://www.linkedin.com/in/sidhantnagpal/)
-**Timezone**              |   IST (UTC+5:30)
-
-
-### Personal Background
+### Background
 
 I am Sidhant Nagpal, currently enrolled in my sixth semester (third year) for a four year
 bachelors degree _(B.E.)_ in _Computer Engineering (COE)_ at _Netaji Subhas Institute of
@@ -50,13 +38,11 @@ over a 1000 algorithmic problems on various Online Judges - _Codeforces, SPOJ,
 CodeChef, TopCoder_.
 I have been presented with _Ramanujan Award_ by _NSIT_ for excellent academic performance in
 the Mathematics Courses which were a part of the curriculum.
-I have participated and achieved good ranks in Programming Contests - _Google Code Jam (reached
-Round 2), Google Kickstart (Round B rank 60, Round G rank 105), ACM ICPC India Regionals
-(Amritapuri Onsite rank 41, Gwalior Onsite rank 41)_.
+I have participated and achieved good ranks in Programming Contests - _Google Code Jam, Google Kickstart, ACM ICPC India Regionals_.
 
 ### Programming Skills
-* I work on _Ubuntu 16.04 Xenial Xerus (LTS)_. I prefer _Sublime Text_ as my
-primary text editor, because it is fast, responsive, and minimalistic. I have been using
+* I work on _Ubuntu 16.04 Xenial Xerus_. I prefer _Sublime Text_ as my
+primary text editor, because it is fast, responsive, and minimalist. I have been using
 _Sublime Text_ and _GNU/Linux (Ubuntu)_ for about 3 years.
 * I have been programming for about 5 years. I am proficient in _C/C++_ and _Python_. My [GitHub
 Page](https://github.com/sidhantnagpal) has details about all the projects I've taken up.
